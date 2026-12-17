@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101735"><title>Leyva & Cie · Estilo masculino</title>
+  <meta name="description" content="Descubre marcas, prendas y colecciones para hombre en Leyva & Cie.">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css">
+  <script src="/store.js" defer></script>
+</head>
+<body>
+  <div class="announcement" id="announcement">POLOS PARA HOMBRE · LEYVA & CIE</div>
+  <header class="store-header">
+    <a href="/" class="brand-mark" aria-label="Leyva & Cie, inicio"><img src="/assets/logo.webp" alt="Leyva & Cie"></a>
+    <nav class="desktop-nav" aria-label="Navegación principal"><a href="#colecciones">Colecciones</a><a href="#catalogo">Catálogo</a><a href="#nosotros">Nuestra esencia</a></nav>
+    <div class="header-actions"><button id="mobileMenu" class="icon-button menu-button" aria-label="Abrir menú">☰</button><a href="#catalogo" class="nav-cta">EXPLORAR PRENDAS <span>↗</span></a></div>
+  </header>
+  <nav class="mobile-nav hidden" id="mobileNav" aria-label="Menú móvil"><a href="#colecciones">Colecciones</a><a href="#catalogo">Catálogo</a><a href="#nosotros">Nuestra esencia</a></nav>
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-photo" role="img" aria-label="Selección de polos Armani Exchange, Guess y Nautica">
+        <div class="hero-look"><img src="/assets/catalog/01.webp" alt=""></div>
+        <div class="hero-look"><img src="/assets/catalog/20.webp" alt=""></div>
+        <div class="hero-look"><img src="/assets/catalog/29.webp" alt=""></div>
+        <span class="hero-photo-label">SELECCIÓN MULTIMARCA · LEYVA & CIE</span>
+      </div><div class="hero-shade"></div>
+      <div class="hero-content container"><div class="eyebrow light"><span class="rule"></span> LEYVA & CIE · EDICIÓN MASCULINA</div><h1 id="heroTitle">El carácter<br><em>se lleva puesto.</em></h1><p id="heroText">Prendas para hombres que eligen cada detalle.</p><a class="button button-ivory" href="#catalogo">DESCUBRE EL CATÁLOGO <span>↗</span></a></div>
+      <div class="hero-bottom"><span>01 / ESTILO ATEMPORAL</span><span>DESLIZA PARA EXPLORAR ↓</span></div>
+    </section>
+    <section class="intro-strip" id="nosotros"><div class="container strip-inner"><span>01 <b>Selección con criterio</b></span><span>02 <b>Diseños para cada ocasión</b></span><span>03 <b>Tu estilo, tus reglas</b></span></div></section>
+    <section class="collections section-pad" id="colecciones"><div class="container"><div class="section-top"><div><p class="eyebrow">UNA SELECCIÓN PARA TI</p><h2>Explora nuestras <em>marcas.</em></h2></div><p class="section-copy">Cada marca tiene su propia forma de entender el estilo. Encuentra la que conecta contigo.</p></div><div class="brand-grid" id="brandGrid"></div></div></section>
+    <section class="catalog-section section-pad" id="catalogo"><div class="container"><div class="section-top catalog-heading"><div><p class="eyebrow">PIEZAS QUE DEJAN HUELLA</p><h2>El <em>catálogo.</em></h2></div><p class="section-copy" id="catalogCount">Descubre nuestra selección.</p></div>
+      <div class="catalog-layout"><aside class="filters"><div class="filters-heading"><h3>Filtrar por</h3><button id="clearFilters" class="text-button">Limpiar</button></div><label class="filter-label" for="search">BUSCAR</label><input type="search" id="search" class="field" placeholder="Nombre, color, marca..."><label class="filter-label" for="brandFilter">MARCA</label><select id="brandFilter" class="field"><option value="">Todas las marcas</option></select><label class="filter-label" for="categoryFilter">CATEGORÍA</label><select id="categoryFilter" class="field"><option value="">Todas las categorías</option></select><label class="filter-label" for="sizeFilter">TALLA</label><select id="sizeFilter" class="field"><option value="">Todas las tallas</option></select><label class="checkline"><input type="checkbox" id="availableOnly"> Solo disponibles</label><div class="aside-note">Encuentra tu próximo favorito. Consulta disponibilidad y detalles directamente por WhatsApp.</div></aside>
+        <div class="catalog-main"><div class="catalog-toolbar"><span id="resultsLabel">Cargando prendas...</span><select id="sort" aria-label="Ordenar productos"><option value="featured">Destacados</option><option value="newest">Más recientes</option><option value="priceAsc">Precio: menor a mayor</option><option value="priceDesc">Precio: mayor a menor</option></select></div><div class="product-grid" id="productGrid"></div><div class="empty-result hidden" id="emptyResult"><div class="empty-icon">✦</div><h3>No encontramos prendas</h3><p>Prueba con otra marca, talla o palabra.</p><button id="emptyClear" class="button button-navy">VER TODO EL CATÁLOGO</button></div></div>
+      </div></div></section>
+    <section class="editorial"><div class="editorial-image"></div><div class="editorial-copy"><p class="eyebrow light">LA ESENCIA LEYVA & CIE</p><h2>Vestir bien es<br><em>una decisión.</em></h2><p>Creemos en prendas que acompañan tus planes, tu ritmo y tu manera de estar en el mundo.</p><a href="#catalogo" class="button button-outline">EXPLORAR AHORA ↗</a></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-main"><div><img src="/assets/logo.webp" alt="Leyva & Cie" class="footer-logo"><p>Ropa masculina con personalidad.</p></div><div><h4>EXPLORA</h4><a href="#colecciones">Marcas</a><a href="#catalogo">Catálogo</a></div><div><h4>CONTACTO</h4><a id="footerWhatsapp" href="#catalogo">Escríbenos por WhatsApp ↗</a><a id="footerInstagram" class="hidden" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Leyva & Cie. Todos los derechos reservados.</span><a href="/admin.html">Administrar tienda</a></div></footer>
+  <a id="floatingWhatsapp" class="floating-whatsapp hidden" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1.1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.9-7.9c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.8 0 1.7 1.2 3.3 1.4 3.5.2.2 2.3 3.5 5.6 4.7 3.3 1.2 3.3.8 3.9.8.6-.1 1.8-.8 2.1-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.2-.6-.4Z"/></svg>
+    <span>Escríbenos</span>
+  </a>
+  <dialog id="productDialog" class="product-dialog"><button id="closeDialog" class="dialog-close" aria-label="Cerrar">×</button><div id="dialogContent"></div></dialog>
+</body></html>

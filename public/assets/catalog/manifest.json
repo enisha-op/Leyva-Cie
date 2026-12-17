@@ -1,0 +1,191 @@
+[
+  {
+    "id": "foto-01",
+    "brand": "Armani Exchange",
+    "category": "Polos",
+    "filename": "ARMANI EXCHANGE (2).HEIC",
+    "url": "/assets/catalog/01.webp"
+  },
+  {
+    "id": "foto-03",
+    "brand": "Armani Exchange",
+    "category": "Polos",
+    "filename": "ARMANI EXCHANGE 1.jpeg",
+    "url": "/assets/catalog/03.webp"
+  },
+  {
+    "id": "foto-04",
+    "brand": "Armani Exchange",
+    "category": "Polos",
+    "filename": "ARMANI EXCHANGE 10.jpeg",
+    "url": "/assets/catalog/04.webp"
+  },
+  {
+    "id": "foto-05",
+    "brand": "Armani Exchange",
+    "category": "Polos",
+    "filename": "ARMANI EXCHANGE 11.jpeg",
+    "url": "/assets/catalog/05.webp"
+  },
+  {
+    "id": "foto-07",
+    "brand": "Armani Exchange",
+    "category": "Polos",
+    "filename": "ARMANI EXCHANGE 2.jpeg",
+    "url": "/assets/catalog/07.webp"
+  },
+  {
+    "id": "foto-08",
+    "brand": "Armani Exchange",
+    "category": "Polos",
+    "filename": "ARMANI EXCHANGE 3.jpeg",
+    "url": "/assets/catalog/08.webp"
+  },
+  {
+    "id": "foto-09",
+    "brand": "Armani Exchange",
+    "category": "Polos",
+    "filename": "ARMANI EXCHANGE 4.jpeg",
+    "url": "/assets/catalog/09.webp"
+  },
+  {
+    "id": "foto-10",
+    "brand": "Armani Exchange",
+    "category": "Polos",
+    "filename": "ARMANI EXCHANGE 5.jpeg",
+    "url": "/assets/catalog/10.webp"
+  },
+  {
+    "id": "foto-11",
+    "brand": "Armani Exchange",
+    "category": "Polos",
+    "filename": "ARMANI EXCHANGE 6.jpeg",
+    "url": "/assets/catalog/11.webp"
+  },
+  {
+    "id": "foto-12",
+    "brand": "Armani Exchange",
+    "category": "Polos",
+    "filename": "ARMANI EXCHANGE 7.jpeg",
+    "url": "/assets/catalog/12.webp"
+  },
+  {
+    "id": "foto-13",
+    "brand": "Armani Exchange",
+    "category": "Polos",
+    "filename": "ARMANI EXCHANGE 8.jpeg",
+    "url": "/assets/catalog/13.webp"
+  },
+  {
+    "id": "foto-14",
+    "brand": "Armani Exchange",
+    "category": "Polos",
+    "filename": "ARMANI EXCHANGE 9.jpeg",
+    "url": "/assets/catalog/14.webp"
+  },
+  {
+    "id": "foto-17",
+    "brand": "Columbia",
+    "category": "Polos",
+    "filename": "COLUMBIA 1.HEIC",
+    "url": "/assets/catalog/17.webp"
+  },
+  {
+    "id": "foto-20",
+    "brand": "Guess",
+    "category": "Polos",
+    "filename": "GUESS 1.HEIC",
+    "url": "/assets/catalog/20.webp"
+  },
+  {
+    "id": "foto-21",
+    "brand": "Hugo",
+    "category": "Polos",
+    "filename": "HUGO 1.HEIC",
+    "url": "/assets/catalog/21.webp"
+  },
+  {
+    "id": "foto-22",
+    "brand": "Hugo",
+    "category": "Polos",
+    "filename": "HUGO 2.HEIC",
+    "url": "/assets/catalog/22.webp"
+  },
+  {
+    "id": "foto-24",
+    "brand": "Karl Lagerfeld",
+    "category": "Polos",
+    "filename": "KARL LAGERFIELD 2.HEIC",
+    "url": "/assets/catalog/24.webp"
+  },
+  {
+    "id": "foto-25",
+    "brand": "Karl Lagerfeld",
+    "category": "Polos",
+    "filename": "KARL LAGERFIELD.HEIC",
+    "url": "/assets/catalog/25.webp"
+  },
+  {
+    "id": "foto-26",
+    "brand": "Michael Kors",
+    "category": "Polos",
+    "filename": "MICHAEL KORS 1.HEIC",
+    "url": "/assets/catalog/26.webp"
+  },
+  {
+    "id": "foto-27",
+    "brand": "Michael Kors",
+    "category": "Polos",
+    "filename": "MICHAEL KORS 4.HEIC",
+    "url": "/assets/catalog/27.webp"
+  },
+  {
+    "id": "foto-28",
+    "brand": "Michael Kors",
+    "category": "Polos",
+    "filename": "MICHEL KORS 3.HEIC",
+    "url": "/assets/catalog/28.webp"
+  },
+  {
+    "id": "foto-29",
+    "brand": "Nautica",
+    "category": "Polos",
+    "filename": "NAUTICA 1.HEIC",
+    "url": "/assets/catalog/29.webp"
+  },
+  {
+    "id": "foto-30",
+    "brand": "Nautica",
+    "category": "Polos",
+    "filename": "NAUTICA 2.HEIC",
+    "url": "/assets/catalog/30.webp"
+  },
+  {
+    "id": "foto-31",
+    "brand": "Polo Ralph Lauren",
+    "category": "Polos",
+    "filename": "POLO RALPH LAURENT 1.HEIC",
+    "url": "/assets/catalog/31.webp"
+  },
+  {
+    "id": "foto-32",
+    "brand": "The North Face",
+    "category": "Polos",
+    "filename": "THE NORTH FACE 1.jpeg",
+    "url": "/assets/catalog/32.webp"
+  },
+  {
+    "id": "foto-33",
+    "brand": "The North Face",
+    "category": "Polos",
+    "filename": "THE NORTH FACE 2.jpeg",
+    "url": "/assets/catalog/33.webp"
+  },
+  {
+    "id": "foto-34",
+    "brand": "Tommy Hilfiger",
+    "category": "Polos",
+    "filename": "TOMMY HILFIGER.HEIC",
+    "url": "/assets/catalog/34.webp"
+  }
+]
